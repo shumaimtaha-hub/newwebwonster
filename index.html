@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Professional Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Font Awesome for icons (free) -->
+  <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo"><a href="#">MyBrand</a></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="burger" id="burger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HOME SECTION ===== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Welcome to My Portfolio</h1>
+      <p>Professional web solutions for modern businesses.</p>
+      <a href="#services" class="btn">Explore Services</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://picsum.photos/seed/hero/1200/800" alt="Hero Image">
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a seasoned web developer with 5+ years of experience crafting clean, accessible, and
+      high‑performance websites. I specialize in responsive design, progressive enhancement,
+      and integrating modern APIs.
+    </p>
+    <div class="about-skills">
+      <div class="skill">
+        <i class="fas fa-code"></i>
+        <h3>Web Development</h3>
+        <p>HTML5, CSS3, JavaScript, React, Vue</p>
+      </div>
+      <div class="skill">
+        <i class="fas fa-paint-brush"></i>
+        <h3>Design</h3>
+        <p>UI/UX, Figma, Adobe XD</p>
+      </div>
+      <div class="skill">
+        <i class="fas fa-cloud"></i>
+        <h3>Cloud Services</h3>
+        <p>Netlify, Vercel, Firebase, Supabase</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services" class="services">
+    <h2>What I Offer</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <i class="fas fa-mobile-alt"></i>
+        <h3>Responsive Design</h3>
+        <p>Mobile‑first layouts that look great on all devices.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-code-branch"></i>
+        <h3>Web Development</h3>
+        <p>Clean, well‑structured code with modern best practices.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-cloud-upload-alt"></i>
+        <h3>Deployment Automation</h3>
+        <p>CI/CD pipelines with Netlify, Vercel, or GitHub Actions.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-database"></i>
+        <h3>Database Integration</h3>
+        <p>PostgreSQL, Firebase Firestore, Supabase, MongoDB.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO SECTION ===== -->
+  <section id="portfolio" class="portfolio">
+    <h2>Recent Projects</h2>
+    <div class="portfolio-grid">
+      <div class="project-card">
+        <img src="https://picsum.photos/seed/proj1/400/300" alt="Project 1">
+        <h3>Project One</h3>
+        <p>Responsive e‑commerce site built with React.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/seed/proj2/400/300" alt="Project 2">
+        <h3>Project Two</h3>
+        <p>Static portfolio hosted on Netlify with form handling.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/seed/proj3/400/300" alt="Project 3">
+        <h3>Project Three</h3>
+        <p>Full‑stack app using Vue and Supabase.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="contact">
+    <h2>Get In Touch</h2>
+    <form action="https://formspree.io/f/maykzvzo" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="_replyto" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2024 MyBrand. All rights reserved.</p>
+    <div class="social">
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-github"></i></a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
